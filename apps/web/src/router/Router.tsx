@@ -2,6 +2,9 @@ import {BrowserRouter, Routes, Route, Outlet} from 'react-router-dom';
 import HomePage from "../pages/HomePage/HomePage.tsx";
 import Header from "../components/Header/Header.tsx";
 import Footer from "../components/Footer/Footer.tsx";
+import AuthPage from "../pages/Auth/AuthPage.tsx";
+import CartPage from "../pages/Cart/CartPage.tsx";
+import Error404 from "../pages/Error404/Error404.tsx";
 
 
 const Layout = () => {
@@ -23,6 +26,9 @@ export default function AppRouter() {
             <Routes>
                 <Route element={<Layout/>}>
                     <Route index element={<HomePage/>}/>
+                    <Route path={"/auth"} element={<AuthPage/>}/>
+                    <Route path={"/cart"} element={<CartPage/>}/>
+                    <Route path={"/*"} element={<Error404/>}/>
                 </Route>
             </Routes>
         </BrowserRouter>
