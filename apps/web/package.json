@@ -1,0 +1,28 @@
+{
+  "name": "@app/web",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "@app/shared": "workspace:*",
+    "@tanstack/react-query": "^5",
+    "fs": "0.0.1-security",
+    "fs-extra": "^11.4.1",
+    "react": "^19",
+    "react-dom": "^19",
+    "react-router-dom": "^7.18.8",
+    "router": "^2.3.0",
+    "vitest": "^5.1.2"
+  },
+  "devDependencies": {
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@vitejs/plugin-react": "^6",
+    "vite": "^8"
+  }
+}
