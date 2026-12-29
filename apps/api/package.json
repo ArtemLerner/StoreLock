@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "node --watch --env-file=../../.env src/server.ts",
-    "typecheck": "tsc"
+    "typecheck": "tsc",
+    "migrate": "node-pg-migrate"
   },
   "dependencies": {
     "@app/shared": "workspace:*",
@@ -16,5 +17,10 @@
     "pg": "^8",
     "zod": "^4.2.0"
   },
-  "devDependencies": { "@types/node": "^26", "@types/pg": "^8" }
+  "devDependencies": {
+    "@types/node": "^26",
+    "@types/pg": "^8",
+    "dotenv": "^18.0.10",
+    "node-pg-migrate": "^9.0.1"
+  }
 }

@@ -13,6 +13,7 @@ app.setValidatorCompiler(validatorCompiler);
 app.setSerializerCompiler(serializerCompiler);
 pool.on('error', (err) => app.log.error(err));
 
+
 app.get('/health', {
   schema: { response: { 200: HealthSchema, 503: HealthSchema } },
 }, async (request, reply) => {
