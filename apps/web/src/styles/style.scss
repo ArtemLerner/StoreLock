@@ -2,7 +2,7 @@ $font-manrope: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-se
 $font-inter: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 
 $bg-page: #ffffff;
-$bg-header: #f7f7f4; // --Cararra
+$bg-header: rgba(233, 234, 229, 1); // --Cararra
 $bg-footer: #151713; // --Log Cabin
 $border-frame: #c6c9bf; // --Kangaroo
 $border-footer-divider: rgba(198, 201, 191, 0.22);
@@ -11,6 +11,10 @@ $text-main: #151713; // --text-rgb-21-23-19
 $text-muted: #5b5f56; // --text-rgb-91-95-86
 $text-footer-light: #f7f7f4; // --text-rgb-247-247-244
 $text-footer-muted: #c6c9bf; // --text-rgb-198-201-191
+
+
+$accent: #ff4d00;
+$bg-card: #f7f7f4;
 
 *,
 *::before,
@@ -262,6 +266,103 @@ body {
         }
       }
     }
+    .login-block{
+      display: flex;
+      justify-content: center;
+    }
+    .login {
+      display: flex;
+      justify-content: center;
+      flex-direction: column;
+      gap: 16px;
+      width: 100%;
+      max-width: 560px;
+      padding: 32px;
+      background: $bg-card;
+      border-radius: 24px;
+      box-shadow:
+              0 1px 2px rgba($text-main, 0.05),
+              0 8px 24px rgba($text-main, 0.05);
+
+      &__title {
+        font-family: $font-manrope;
+        font-size: 48px;
+        font-weight: 700;
+        line-height: 1.1;
+      }
+
+      &__field {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+
+        & + & {
+          margin-top: 22px;
+        }
+      }
+
+      &__label {
+        font-size: 16px;
+        font-weight: 700;
+        line-height: 1.2;
+      }
+
+      &__input {
+        width: 100%;
+        height: 52px;
+        padding: 0 15px;
+        background: $bg-card;
+        border: 1px solid $border-frame;
+        border-radius: 14px;
+        color: $text-main;
+        font: 400 16px $font-inter;
+
+        &::placeholder {
+          color: $text-main;
+          opacity: 1;
+        }
+
+        &:focus-visible {
+          outline: 2px solid $accent;
+          outline-offset: 2px;
+        }
+      }
+
+      &__button {
+        width: 100%;
+        height: 52px;
+        border: 1px solid transparent;
+        border-radius: 14px;
+        font: 700 16px $font-inter;
+        cursor: pointer;
+        transition: filter 0.2s ease, background-color 0.2s ease;
+
+        &:focus-visible {
+          outline: 2px solid $text-main;
+          outline-offset: 2px;
+        }
+
+        &--primary {
+          margin-top: 22px;
+          background: $accent;
+          color: #fff;
+
+          &:hover {
+            filter: brightness(0.92);
+          }
+        }
+
+        &--outline {
+          background: transparent;
+          border-color: $text-main;
+          color: $text-main;
+
+          &:hover {
+            background: rgba($text-main, 0.06);
+          }
+        }
+      }
+    }
   }
 }
 
@@ -366,3 +467,5 @@ body {
     }
   }
 }
+
+

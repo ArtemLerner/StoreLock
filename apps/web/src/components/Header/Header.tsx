@@ -1,5 +1,5 @@
 import {Link, NavLink} from 'react-router-dom';
-import AuthPage from "../../pages/Auth/AuthPage.tsx";
+import AuthPage from "../../pages/AuthPage/AuthPage.tsx";
 
 
 export default function Header() {
